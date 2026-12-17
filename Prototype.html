@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -69,6 +68,266 @@
         nav a:hover {
             color: #18c2b8;
         }
+
+        /* Hero Section */
+        .hero {
+            min-height: 232px;
+            background: #f2f7fa;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 29px 5%;
+            gap: 35px;
+        }
+
+        .hero-content {
+            max-width: 430px;
+        }
+
+        .eyebrow {
+            color: #009c98;
+            font-size: 9px;
+            font-weight: bold;
+            letter-spacing: 0.3px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 25px;
+            line-height: 1.12;
+            margin-bottom: 14px;
+            color: #142f4b;
+        }
+
+        .description {
+            color: #71869b;
+            font-size: 11px;
+            line-height: 1.55;
+            margin-bottom: 12px;
+        }
+
+        .main-button {
+            display: inline-block;
+            background: #08aaa3;
+            color: #08334a;
+            text-decoration: none;
+            padding: 9px 13px;
+            font-size: 9px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .main-button:hover {
+            background: #078f8a;
+            color: white;
+        }
+
+        /* Catalogue Card */
+        .catalogue-card {
+            width: 273px;
+            background: white;
+            border: 1px solid #d5e1ea;
+            border-radius: 11px;
+            padding: 16px 18px 11px;
+            box-shadow: 0 1px 3px rgba(20,50,75,0.04);
+        }
+
+        .catalogue-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 8px;
+            font-weight: bold;
+            color: #617990;
+            margin-bottom: 14px;
+        }
+
+        .organised {
+            color: #009b92;
+            font-size: 8px;
+        }
+
+        .catalogue-inner {
+            background: #f3f7fa;
+            border: 1px solid #dce6ee;
+            border-radius: 8px;
+            padding: 13px 13px 10px;
+        }
+
+        .catalogue-inner h3 {
+            font-size: 13px;
+            margin-bottom: 7px;
+        }
+
+        .catalogue-inner p {
+            font-size: 9px;
+            color: #8193a5;
+            margin-bottom: 11px;
+        }
+
+        .progress-bar {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .progress-bar div {
+            height: 4px;
+            border-radius: 5px;
+        }
+
+        .progress-one {
+            width: 90%;
+            background: #82d9d1;
+        }
+
+        .progress-two {
+            width: 70%;
+            background: #d3e3e9;
+        }
+
+        .progress-three {
+            width: 80%;
+            background: #d3e3e9;
+        }
+
+        /* Catalogue Statistics */
+        .catalogue-stats {
+            display: flex;
+            gap: 7px;
+            margin-top: 10px;
+        }
+
+        .stat {
+            flex: 1;
+            text-align: center;
+            border: 1px solid #d8e4ed;
+            border-radius: 5px;
+            padding: 5px 2px;
+        }
+
+        .stat h3 {
+            font-size: 12px;
+            margin-bottom: 3px;
+        }
+
+        .stat p {
+            font-size: 7px;
+            color: #8193a5;
+        }
+
+        /* Product Categories */
+        .categories {
+            background: white;
+            padding: 17px 5% 24px;
+        }
+
+        .categories .eyebrow {
+            margin-bottom: 7px;
+        }
+
+        .categories h2 {
+            font-size: 17px;
+            margin-bottom: 4px;
+        }
+
+        .category-description {
+            font-size: 9px;
+            color: #8294a7;
+            margin-bottom: 12px;
+        }
+
+        .category-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+
+        .category-card {
+            min-height: 63px;
+            border: 1px solid #d7e3ec;
+            border-radius: 8px;
+            padding: 8px 9px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            background: white;
+            transition: 0.2s ease;
+        }
+
+        .category-card:hover {
+            border-color: #08aaa3;
+            transform: translateY(-2px);
+        }
+
+        .category-icon {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            background: #e2f6f4;
+            border-radius: 5px;
+        }
+
+        .category-text h4 {
+            font-size: 9px;
+            margin: 4px 0 15px;
+            white-space: nowrap;
+        }
+
+        .category-text p {
+            font-size: 7px;
+            color: #8294a7;
+            line-height: 1.4;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 700px) {
+            header {
+                padding: 10px 15px;
+                height: auto;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            nav {
+                gap: 15px;
+                margin: 0;
+                flex-wrap: wrap;
+            }
+
+            .hero {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 30px 20px;
+            }
+
+            .hero-content {
+                max-width: 100%;
+            }
+
+            .catalogue-card {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            .category-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 420px) {
+            nav {
+                gap: 10px;
+            }
+
+            .category-container {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 22px;
+            }
+        }
     </style>
 </head>
 
@@ -89,5 +348,117 @@
         </nav>
     </header>
 
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <p class="eyebrow">
+                PNEUMATIC COMPONENTS & AUTOMATION SOLUTIONS
+            </p>
+
+            <h1>
+                Find the right component.<br>
+                Request a quote faster.
+            </h1>
+
+            <p class="description">
+                Explore industrial pneumatic parts in one organised place.
+                Browse product categories, review technical information and
+                prepare your enquiry for the components your business needs.
+            </p>
+
+            <a href="#categories" class="main-button">
+                Browse Product Categories
+            </a>
+        </div>
+
+        <!-- Catalogue Card -->
+        <div class="catalogue-card">
+
+            <div class="catalogue-header">
+                <span>PRODUCT CATALOGUE</span>
+                <span class="organised">● Organised selection</span>
+            </div>
+
+            <div class="catalogue-inner">
+                <h3>Industrial components</h3>
+                <p>Find parts by category and technical need</p>
+
+                <div class="progress-bar">
+                    <div class="progress-one"></div>
+                    <div class="progress-two"></div>
+                    <div class="progress-three"></div>
+                </div>
+            </div>
+
+            <div class="catalogue-stats">
+                <div class="stat">
+                    <h3>04</h3>
+                    <p>Categories</p>
+                </div>
+
+                <div class="stat">
+                    <h3>01</h3>
+                    <p>Catalogue</p>
+                </div>
+
+                <div class="stat">
+                    <h3>RFQ</h3>
+                    <p>Enquiry</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="categories" id="categories">
+
+        <p class="eyebrow">EXPLORE OUR RANGE</p>
+
+        <h2>Browse product categories</h2>
+
+        <p class="category-description">
+            A clear starting point for finding commonly used pneumatic components.
+        </p>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <div class="category-icon"></div>
+                <div class="category-text">
+                    <h4>Pneumatic Cylinders</h4>
+                    <p>Actuators and cylinders for industrial motion.</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon"></div>
+                <div class="category-text">
+                    <h4>Control Valves</h4>
+                    <p>Valves and controls for directing air flow.</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon"></div>
+                <div class="category-text">
+                    <h4>Air Preparation</h4>
+                    <p>Filters, regulators and lubricators.</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon"></div>
+                <div class="category-text">
+                    <h4>Fittings & Accessories</h4>
+                    <p>Connectors and supporting accessories.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
 </body>
 </html>
+
